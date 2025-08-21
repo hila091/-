@@ -1,0 +1,30 @@
+#enum
+from enum import Enum
+#כל המקומות בעולם שאנחנו מתחייבים ללקוחות שלנו
+# שהם יוכלו להגיע לגבי אנטישמיות לא הבטחנו כלום
+class Destinations(Enum):
+    TLV = "Tel Aviv"
+    LHR = "London"
+    JFK = "New York"
+    CDG = "Paris"
+    FRA = "Frankfurt"
+    AMS = "Amsterdam"
+    DXB = "Dubai"
+    HND = "Tokyo"
+    SIN = "Singapore"
+    IST = "Istanbul"
+    LAX = "Los Angeles"
+    MIA = "Miami"
+    ORD = "Chicago"
+    BKK = "Bangkok"
+    SYD = "Sydney"
+    GRU = "São Paulo"
+    BCN = "Barcelona"
+    ROM = "Rome"
+    MEX = "Mexico City"
+    SFO = "San Francisco"
+    YYZ = "Toronto"
+    JNB = "Johannesburg"
+    DEL = "Delhi"
+    PEK = "Beijing"
+    ZRH = "Zurich"

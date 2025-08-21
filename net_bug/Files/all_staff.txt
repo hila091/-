@@ -1,0 +1,7 @@
+{"id": 1, "first_name": "Ahmadinejad", "last_name": "Cohen", "age": 34, "phone_num": "05333333333", "employee_num": 1, "is_on_shift": true, "manager_password": "potato!", "type": "AirPortManager"}
+{"id": 2, "first_name": "shirly", "last_name": "jakovitz", "age": 24, "phone_num": "0544444444", "employee_num": 2, "is_on_shift": true, "section": "Terminal 3", "type": "GroundAttendant"}
+{"id": 3, "first_name": "sec", "last_name": "urity", "age": 45, "phone_num": "056666666", "employee_num": 3, "is_on_shift": true, "weapon_type": "teeth", "section": "Terminal 3", "type": "SecurityGuard"}
+{"id": 4, "first_name": "man", "last_name": "ager", "age": 7, "phone_num": "0595959595", "employee_num": 4, "is_on_shift": true, "section": "Terminal 3", "workers_in_section": null, "type": "ShiftManager"}
+{"id": 5, "first_name": "pi", "last_name": "lot", "age": 74, "phone_num": "0525252525", "employee_num": 5, "is_on_shift": true, "type": "Pilot", "airplane_type": "bimba", "flight_id": null}
+{"id": 6, "first_name": "air", "last_name": "anit", "age": 12, "phone_num": "052525252", "employee_num": 6, "is_on_shift": false, "flight": null, "is_in_flight": false, "type": "AirAttendant"}
+{"id": 7, "first_name": "pola", "last_name": "dolo", "age": 34, "phone_num": "344567889076", "employee_num": 12, "is_on_shift": false, "type": "Pilot", "airplane_type": "solo", "flight_id": null}

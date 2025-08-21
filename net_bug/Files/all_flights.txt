@@ -1,0 +1,1 @@
+{"id": 1, "plane_id": 123456, "destination": "Tel Aviv", "origin": "S\u00e3o Paulo", "gate": "k19", "departure_date": "2026-08-09T15:24:00", "arrival_date": "2026-08-10T15:24:00", "flight_status": "Scheduled", "crew_member_ids": [4, 5], "passenger_ids": []}
